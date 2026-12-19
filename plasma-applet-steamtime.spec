@@ -4,7 +4,7 @@
 Summary:	Plasma applet that provides clock via steampunk interface
 Name:		plasma-applet-%{oname}
 Version:	1.1
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		Graphical desktop/KDE
 Url:		https://kde-apps.org/content/show.php?content=%{kdeid}
